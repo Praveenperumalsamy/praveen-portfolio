@@ -1,0 +1,15 @@
+<svg width="32" height="32" viewBox="-100 -100 200 200" xmlns="http://www.w3.org/2000/svg">
+  <rect x="-100" y="-100" width="200" height="200" fill="#0A0A0A"/>
+  <polygon points="0,-80 69.3,-40 69.3,40 0,80 -69.3,40 -69.3,-40"
+    fill="none" stroke="#D4A853" stroke-width="2"/>
+  <polygon points="0,-68 58.9,-34 58.9,34 0,68 -58.9,34 -58.9,-34"
+    fill="none" stroke="#D4A853" stroke-width="0.5" opacity="0.3"/>
+  <text x="0" y="12" text-anchor="middle"
+    font-family="Georgia, serif" font-size="42" fill="#D4A853" letter-spacing="-2">SP</text>
+  <circle cx="0" cy="-80" r="2.5" fill="#D4A853" opacity="0.6"/>
+  <circle cx="69.3" cy="-40" r="2.5" fill="#D4A853" opacity="0.6"/>
+  <circle cx="69.3" cy="40" r="2.5" fill="#D4A853" opacity="0.6"/>
+  <circle cx="0" cy="80" r="2.5" fill="#D4A853" opacity="0.6"/>
+  <circle cx="-69.3" cy="40" r="2.5" fill="#D4A853" opacity="0.6"/>
+  <circle cx="-69.3" cy="-40" r="2.5" fill="#D4A853" opacity="0.6"/>
+</svg>
